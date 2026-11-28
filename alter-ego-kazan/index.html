@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className = 'js';</script>
+<title>Альтер Эго — семейный фитнес-клуб в Казани · демо-концепт</title>
+<meta name="description" content="Демо-концепт сайта: тренажёрный зал, бассейн, групповые занятия и детские секции на ул. Николая Ершова, 16 в Казани. Пример расписания и абонементы.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E2A28">
+<meta property="og:title" content="Альтер Эго — семейный фитнес-клуб в Казани">
+<meta property="og:description" content="Тренажёрный зал, бассейн, групповые занятия и секции для детей на улице Николая Ершова, 16.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="bilder/web/hero-bassein-640.webp 640w, bilder/web/hero-bassein-1280.webp 1280w, bilder/web/hero-bassein-1920.webp 1920w" imagesizes="(min-width:900px) 48vw, 92vw">
+<style>
+@font-face{font-family:'Manrope';src:url('fonts/manrope-800.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0400-045F,U+2010-2026,U+20BD,U+2116,U+2192,U+2605,U+2713}
+@font-face{font-family:'Manrope';src:url('fonts/manrope-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0400-045F,U+2010-2026,U+20BD,U+2116,U+2192,U+2605,U+2713}
+@font-face{font-family:'Golos Text';src:url('fonts/golos-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0400-045F,U+2010-2026,U+20BD,U+2116,U+2192,U+2605,U+2713}
+@font-face{font-family:'Golos Text';src:url('fonts/golos-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0400-045F,U+2010-2026,U+20BD,U+2116,U+2192,U+2605,U+2713}
+@font-face{font-family:'Golos Text';src:url('fonts/golos-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+0400-045F,U+2010-2026,U+20BD,U+2116,U+2192,U+2605,U+2713}
+
+:root{
+  --paper:#F7F4EF; --surface:#FFFFFF; --ink:#1F1712; --text:#463B33; --muted:#63584F;
+  --line:#E5DCD1; --line-2:#D3C7B6;
+  --bronze:#A8845A; --bronze-ink:#6E4F29; --bronze-soft:#F0E5D4;
+  --btn:#8B6538; --btn-hover:#77542C;
+  --dark:#0E2A28; --dark-2:#14322F; --on-dark:#EDEFEA; --on-dark-soft:#AEB9B3; --bronze-dark:#CDA87E;
+  --wrap:1240px; --pad:clamp(20px,4vw,44px); --sec:clamp(72px,10vw,132px);
+  --r-lg:24px; --r-md:16px; --r-pill:999px;
+  --sh-1:0 1px 2px rgba(31,23,18,.05),0 8px 24px rgba(31,23,18,.06);
+  --sh-2:0 2px 4px rgba(31,23,18,.06),0 24px 60px rgba(31,23,18,.12);
+  --f-head:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-body:'Golos Text',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1); --spring:cubic-bezier(.34,1.28,.52,1);
+  --dur-press:100ms; --dur-feedback:200ms; --dur-ui:280ms;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-family:var(--f-head);font-weight:800;color:var(--ink);text-wrap:balance;letter-spacing:-.03em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--surface);color:var(--ink);padding:12px 18px;border-radius:var(--r-pill);box-shadow:var(--sh-1);transition:transform var(--dur-ui) var(--ease-out)}
+.skip:focus{transform:translateY(76px)}
+.sec{background:var(--bg);color:var(--fg);padding-block:var(--sec);scroll-margin-top:96px}
+.sec--paper{--bg:var(--paper);--fg:var(--text)}
+.sec--surface{--bg:var(--surface);--fg:var(--text)}
+.sec--dark{--bg:var(--dark);--fg:var(--on-dark)}
+.sec__head{max-width:720px;margin-bottom:clamp(32px,4vw,56px)}
+.sec--dark .sec__h2{color:var(--on-dark)}
+.sec__h2{font-size:clamp(32px,4vw,56px);line-height:1.06}
+.sec__lead{margin-top:16px;font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--muted)}
+.sec--dark .sec__lead{color:var(--on-dark-soft)}
+.eyebrow{display:flex;align-items:flex-start;gap:10px;font-size:14px;font-weight:500;color:var(--bronze-ink);margin-bottom:14px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none;margin-top:.55em}
+.sec--dark .eyebrow{color:var(--bronze-dark)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 26px;border-radius:var(--r-pill);border:1px solid transparent;font-family:var(--f-body);font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform var(--dur-press) var(--ease-out),background-color var(--dur-feedback) var(--ease-out),box-shadow var(--dur-feedback) var(--ease-out),border-color var(--dur-feedback) var(--ease-out)}
+.btn--primary{background:var(--btn);color:#fff;min-height:54px;box-shadow:var(--sh-1)}
+.btn--primary:hover{background:var(--btn-hover)}
+.btn--ghost{background:transparent;color:inherit;border-color:var(--line-2)}
+.btn--ghost:hover{background:var(--surface);border-color:var(--bronze)}
+.hero .btn--ghost:hover,.sec--dark .btn--ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55)}
+.btn--light{background:var(--surface);color:var(--ink)}
+.btn--light:hover{background:var(--bronze-soft)}
+.btn--full{width:100%}
+.btn:active{transform:scale(.96)}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;transition:transform var(--dur-press) var(--ease-out),background-color var(--dur-feedback) var(--ease-out)}
+.icon-btn:active{transform:scale(.92)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{transform:translateY(-1px)}
+  .icon-btn:hover{background:var(--bronze-soft)}
+}
+
+/* Demo banner */
+.demo{background:var(--dark-2);color:var(--on-dark);font-size:13.5px;line-height:1.45}
+.demo__in{display:block;padding:8px var(--pad);text-align:center}
+.demo__text{font-size:13.5px;line-height:1.5}
+.demo__link{display:inline-block;padding:5px 2px;color:var(--bronze-dark);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(247,244,239,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+@supports not (backdrop-filter:blur(1px)){.hdr{background:var(--paper)}}
+.hdr__in{display:flex;align-items:center;gap:24px;min-height:76px;transition:min-height var(--dur-ui) var(--ease-out)}
+.hdr.is-small .hdr__in{min-height:64px;box-shadow:var(--sh-1)}
+.hdr__brand{display:flex;align-items:center;gap:11px;min-height:48px;padding:4px 0;text-decoration:none;margin-right:auto}
+.mark{width:38px;height:38px;flex:none;color:var(--bronze);transition:width var(--dur-ui) var(--ease-out),height var(--dur-ui) var(--ease-out)}
+.hdr.is-small .mark{width:32px;height:32px}
+.mark__wave{stroke:var(--dark);fill:none}
+.foot .mark__wave{stroke:var(--on-dark)}
+.foot .brand__name{color:var(--on-dark)}
+.brand__name{display:block;font-family:var(--f-head);font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+.brand--light .brand__name{color:var(--on-dark)}
+.brand__sub{display:block;font-size:12px;font-weight:500;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
+.brand--light .brand__sub{color:var(--on-dark-soft)}
+.nav{display:flex;align-items:center;gap:6px}
+.nav__link{position:relative;padding:12px 10px;min-height:44px;display:inline-flex;align-items:center;font-size:15.5px;font-weight:500;color:var(--text);text-decoration:none;border-radius:var(--r-pill);white-space:nowrap;transition:color var(--dur-feedback) var(--ease-out),background-color var(--dur-feedback) var(--ease-out)}
+.nav__link:hover{color:var(--ink);background:var(--bronze-soft)}
+.hdr__phone{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;font-size:15.5px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hdr__cta{margin-left:6px}
+.hdr__burger{display:none}
+.hdr__bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--bronze);transform:scaleX(0);transform-origin:0 50%}
+.mnav{display:none}
+
+/* Hero */
+.hero{position:relative;background:var(--dark);color:var(--on-dark);overflow:hidden;padding-block:clamp(28px,4.5vw,60px) clamp(36px,5vw,68px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 8% 0%,rgba(168,132,90,.20),transparent 62%);pointer-events:none}
+.hero__in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);grid-template-areas:"head media" "cta media" "facts media";column-gap:clamp(24px,4vw,56px);align-items:start}
+.hero__head{grid-area:head}
+.hero__eyebrow{color:var(--bronze-dark)}
+.hero__h1{font-size:clamp(40px,5.6vw,76px);line-height:1.07;color:var(--on-dark);margin-bottom:20px}
+.hero__lead{max-width:30em;font-size:clamp(17px,1.6vw,20px);line-height:1.55;color:var(--on-dark-soft)}
+.hero__cta{grid-area:cta;display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero__facts{grid-area:facts;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(237,239,234,.16);font-size:14.5px;color:var(--on-dark-soft)}
+.hero__facts li{white-space:nowrap}
+.hero__facts b{color:var(--on-dark);font-weight:600}
+.hero__media{grid-area:media;align-self:center;position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-2);background:var(--dark-2)}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;aspect-ratio:4/3.1}
+.hero__cap{position:absolute;left:16px;bottom:14px;right:16px;font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.86);text-shadow:0 1px 8px rgba(0,0,0,.55)}
+
+/* Benefits strip */
+.benefits{--bg:var(--paper);--fg:var(--text);padding-block:clamp(28px,3.4vw,40px);border-bottom:1px solid var(--line)}
+.benefits__list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.benefit{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.benefit__n{font-family:var(--f-head);font-weight:800;font-size:14px;color:var(--bronze-ink);padding-top:3px;font-variant-numeric:tabular-nums}
+.benefit__t{font-size:15.5px;line-height:1.45;color:var(--text)}
+.benefit__t b{display:block;color:var(--ink);font-weight:600}
+
+/* Areas */
+.areas__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-1);transition:transform var(--dur-ui) var(--ease-out),box-shadow var(--dur-ui) var(--ease-out)}
+.card__media{position:relative;overflow:hidden;background:var(--bronze-soft)}
+.card__media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform 700ms var(--ease-out)}
+.card__body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card__h3{font-size:21px;line-height:1.25;letter-spacing:-.02em}
+.card__p{font-size:15.5px;line-height:1.55;color:var(--muted)}
+.card__link{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:15px;font-weight:600;color:var(--bronze-ink);text-decoration:none}
+.card__link svg{width:16px;height:16px;transition:transform var(--dur-feedback) var(--ease-out)}
+.card__note{margin-top:clamp(24px,3vw,32px);font-size:14.5px;line-height:1.6;color:var(--muted);max-width:60ch}
+@media (hover:hover) and (pointer:fine){
+  .card:hover{transform:translateY(-3px);box-shadow:var(--sh-2)}
+  .card:hover .card__media img{transform:scale(1.03)}
+  .card__link:hover svg{transform:translateX(4px)}
+}
+
+/* Schedule */
+.sched{--bg:var(--surface);--fg:var(--text)}
+.sched__head{margin-bottom:clamp(24px,3vw,36px)}
+.sched__note{margin-top:14px;font-size:14.5px;line-height:1.55;color:var(--muted);max-width:52ch}
+.sched__today{font-size:15px;color:var(--muted);margin-top:10px}
+.sched__today b{color:var(--ink);font-weight:600}
+.days{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:800px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:66px;padding:8px 4px 12px;border:1px solid transparent;border-radius:var(--r-md) var(--r-md) 0 0;background:transparent;cursor:pointer;transition:background-color var(--dur-feedback) var(--ease-out),color var(--dur-feedback) var(--ease-out)}
+.day__wd{font-size:13px;font-weight:500;color:var(--muted);line-height:1.2}
+.day__d{font-family:var(--f-head);font-weight:700;font-size:17px;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
+.day:hover{background:var(--paper)}
+.day.is-on{background:var(--dark)}
+.day.is-on .day__wd{color:var(--on-dark-soft)}
+.day.is-on .day__d{color:var(--on-dark)}
+.day.is-today .day__wd::after{content:"";display:inline-block;width:5px;height:5px;margin-left:5px;border-radius:50%;background:var(--bronze);vertical-align:middle}
+.days__mark{position:absolute;left:0;bottom:-1px;width:calc(100% / 7);height:3px;background:var(--bronze);border-radius:2px 2px 0 0;transform:translateX(calc(100% * var(--i,0)));transition:transform var(--dur-ui) var(--ease-out)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{min-height:44px;padding:10px 18px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface);color:var(--text);font-size:15px;font-weight:500;cursor:pointer;transition:background-color var(--dur-feedback) var(--ease-out),color var(--dur-feedback) var(--ease-out),border-color var(--dur-feedback) var(--ease-out)}
+.chip:hover{border-color:var(--bronze);color:var(--ink)}
+.chip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+.sched-day{display:block}
+.js .sched-day:not(.is-on){display:none}
+.sched-day__name{display:none}
+.js .sched-list{display:grid;gap:10px}
+.lesson__btn{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;min-height:76px;padding:14px 20px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--surface);color:inherit;text-decoration:none;text-align:left;cursor:pointer;transition:border-color var(--dur-feedback) var(--ease-out),box-shadow var(--dur-feedback) var(--ease-out),transform var(--dur-press) var(--ease-out)}
+.lesson__btn:hover{border-color:var(--bronze);box-shadow:var(--sh-1)}
+.lesson__btn:active{transform:scale(.995)}
+.lesson__time{font-family:var(--f-head);font-weight:700;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.lesson__name{display:block;font-weight:600;font-size:16.5px;color:var(--ink);line-height:1.3}
+.lesson__meta{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:2px}
+.lesson__go{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--bronze-ink);white-space:nowrap}
+.lesson__go svg{width:15px;height:15px}
+.sched-empty{margin-top:8px;padding:22px;border:1px dashed var(--line-2);border-radius:var(--r-md);font-size:15.5px;color:var(--muted);text-align:center}
+.sched-empty[hidden]{display:none}
+
+/* Tariffs */
+.tariffs__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
+.tariff{display:flex;flex-direction:column;gap:14px;padding:30px 26px 28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-1)}
+.tariff__name{font-size:19px;line-height:1.3;letter-spacing:-.02em}
+.tariff__price{display:block;font-family:var(--f-head);font-weight:800;font-size:46px;line-height:1;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tariff__rows{display:grid;font-size:15px;line-height:1.45;border-top:1px solid var(--line)}
+.tariff__rows li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--text)}
+.tariff__val{font-weight:600;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tariff__val.is-no{font-weight:400;color:var(--muted)}
+.tariff .btn{margin-top:auto}
+.tariffs__note{margin-top:clamp(24px,3vw,32px);font-size:14.5px;line-height:1.6;color:var(--muted);max-width:66ch}
+
+/* About */
+.about__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center}
+.about__p{margin-top:18px;font-size:clamp(16.5px,1.5vw,19px);line-height:1.6;color:var(--on-dark-soft);max-width:40ch}
+.about__list{display:grid;gap:10px;margin-top:26px;font-size:15.5px;line-height:1.5;color:var(--on-dark)}
+.about__list li{position:relative;padding-left:24px}
+.about__list li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:2px;background:var(--bronze-dark)}
+.rail{display:flex;gap:14px;min-width:0;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.rail__item{flex:0 0 216px;scroll-snap-align:start;border-radius:var(--r-md);overflow:hidden;background:var(--dark-2)}
+.rail__item img{width:100%;height:290px;object-fit:cover;aspect-ratio:3/4}
+.about__cap{margin-top:16px;font-size:13.5px;line-height:1.5;color:var(--on-dark-soft)}
+
+/* First visit + FAQ */
+.visit__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.visit__lead{margin-top:16px;font-size:clamp(16.5px,1.5vw,19px);line-height:1.6;color:var(--text);max-width:42ch}
+.visit__list{display:grid;gap:12px;margin-top:26px}
+.visit__list li{position:relative;padding-left:26px;font-size:15.5px;line-height:1.5;color:var(--text)}
+.visit__list li::before{content:"";position:absolute;left:0;top:.5em;width:11px;height:2px;background:var(--bronze)}
+.visit__cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.visit__hint{font-size:14px;color:var(--muted)}
+.faq{display:grid;gap:0;border-top:1px solid var(--line)}
+.faq__title{font-size:21px;line-height:1.25;margin-bottom:10px}
+.faq__item{border-bottom:1px solid var(--line)}
+.faq__q{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:16px 0;font-family:var(--f-body);font-size:16.5px;font-weight:600;color:var(--ink);cursor:pointer;list-style:none}
+.faq__q::-webkit-details-marker{display:none}
+.faq__q svg{flex:none;width:18px;height:18px;color:var(--bronze-ink);transition:transform var(--dur-ui) var(--ease-out)}
+.faq__item[open] .faq__q svg{transform:rotate(45deg)}
+.faq__a{padding:0 0 20px;font-size:15.5px;line-height:1.6;color:var(--muted);max-width:52ch}
+
+/* Contact */
+.contact__in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px);align-items:start}
+.contact__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px;margin-top:30px}
+.contact__label{font-size:13.5px;font-weight:500;color:var(--bronze-dark);margin-bottom:6px}
+.contact__val{font-size:17px;line-height:1.5;color:var(--on-dark)}
+.contact__val--big{font-family:var(--f-head);font-weight:700;font-size:clamp(22px,2.2vw,26px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.contact__small{font-size:14px;line-height:1.5;color:var(--on-dark-soft);margin-top:6px}
+.contact__links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.contact__card{padding:26px;border:1px solid rgba(237,239,234,.18);border-radius:var(--r-lg);background:rgba(255,255,255,.04)}
+.rate{display:flex;align-items:baseline;gap:10px;font-family:var(--f-head);font-weight:800;font-size:40px;line-height:1;color:var(--on-dark);letter-spacing:-.03em}
+.rate small{font-family:var(--f-body);font-size:14px;font-weight:500;color:var(--on-dark-soft);letter-spacing:0}
+.rate__stars{color:var(--bronze-dark);font-size:16px;letter-spacing:2px}
+.contact__card p{margin-top:10px;font-size:14.5px;line-height:1.55;color:var(--on-dark-soft)}
+.demo-booking{margin-top:22px;padding:22px;border:1px dashed rgba(237,239,234,.28);border-radius:var(--r-md)}
+.demo-booking h3{font-size:17px;color:var(--on-dark);letter-spacing:-.01em}
+.demo-booking p{margin-top:8px;font-size:14.5px;line-height:1.55;color:var(--on-dark-soft)}
+
+/* Footer */
+.foot{background:var(--dark);color:var(--on-dark-soft);padding-block:36px 40px;border-top:1px solid rgba(237,239,234,.14)}
+.foot__in{display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:flex-start}
+.foot__brand{display:flex;align-items:center;gap:11px}
+.foot__legal{max-width:56ch;margin-top:14px;font-size:13px;line-height:1.6}
+.foot__legal a{color:var(--bronze-dark)}
+.foot__credit{font-size:13px;line-height:1.6;color:var(--on-dark-soft)}
+.foot__credit a{display:inline-block;padding:4px 0}
+
+/* Mobile bar + to top */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;background:rgba(247,244,239,.97);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(110%);transition:transform var(--dur-ui) var(--ease-out)}
+.mbar.is-on{transform:none}
+.mbar__in{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.mbar__a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;padding:6px 4px;border-radius:12px;font-size:12.5px;font-weight:600;color:var(--ink);text-decoration:none;text-align:center;line-height:1.2}
+.mbar__a svg{width:20px;height:20px;color:var(--bronze-ink)}
+.totop{position:fixed;right:24px;bottom:24px;z-index:39;width:46px;height:46px;display:none;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);box-shadow:var(--sh-1);cursor:pointer;opacity:0;transition:opacity var(--dur-ui) var(--ease-out),transform var(--dur-press) var(--ease-out)}
+.totop.is-on{opacity:1}
+
+/* Dialog */
+.sheet{width:min(540px,100%);max-height:min(92dvh,880px);margin:auto auto 0;padding:0;border:0;border-radius:var(--r-lg) var(--r-lg) 0 0;background:var(--surface);color:var(--text);overflow:auto;box-shadow:var(--sh-2)}
+.sheet::backdrop{background:rgba(10,26,25,.58)}
+.sheet__in{display:grid;gap:16px;padding:24px 22px calc(26px + env(safe-area-inset-bottom))}
+.sheet__top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.sheet__title{font-size:22px;line-height:1.2;letter-spacing:-.02em}
+.sheet__note{font-size:14px;line-height:1.5;color:var(--muted)}
+.sheet__note--tight{margin-top:6px}
+.sheet__summary{padding:12px 14px;border-radius:12px;background:var(--paper);font-size:14.5px;line-height:1.5;color:var(--text)}
+.sheet__summary[hidden]{display:none}
+.sheet__course{font-family:var(--f-head);font-weight:700;font-size:19px;line-height:1.3;letter-spacing:-.02em;color:var(--ink);margin-bottom:4px}
+.sheet__detail{font-size:15px;line-height:1.5;color:var(--text)}
+.sheet__ok{padding:18px;border-radius:14px;background:var(--bronze-soft);font-size:15.5px;line-height:1.55;color:var(--ink)}
+.sheet__ok[hidden]{display:none}
+.sheet__ok b{display:block;margin-bottom:4px}
+.sheet [hidden]{display:none}
+
+/* Reveal */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity 520ms var(--ease-out),transform 520ms var(--ease-out)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .js .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.01ms;animation-iteration-count:1;transition-duration:.01ms;scroll-behavior:auto}
+}
+
+/* Responsive */
+@media (max-width:1279px){
+  .hdr__phone{display:none}
+}
+@media (max-width:1100px){
+  .nav,.hdr__phone{display:none}
+  .hdr__burger{display:inline-flex}
+  .hdr__cta{display:none}  .mnav{display:grid;position:fixed;inset:0;z-index:60;background:var(--paper);padding:18px var(--pad) 28px;align-content:start;gap:6px;transform:translateY(-100%);transition:transform var(--dur-ui) var(--ease-out);visibility:hidden}
+  .mnav.is-open{transform:none;visibility:visible}
+  .mnav__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .mnav__link{display:flex;align-items:center;min-height:56px;border-bottom:1px solid var(--line);font-family:var(--f-head);font-weight:700;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .mnav__foot{margin-top:24px;display:grid;gap:10px}
+  .mnav__phone{font-size:19px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+  .mnav__hint{font-size:14px;color:var(--muted)}
+  .is-locked{overflow:hidden}
+  .hero__in{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "cta" "media" "facts"}
+  .about__in,.visit__in,.contact__in{grid-template-columns:minmax(0,1fr)}
+  .areas__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tariffs__grid{grid-template-columns:minmax(0,1fr)}
+  .benefits__list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mbar{display:block}
+}
+@media (max-width:760px){
+  .hero__h1{font-size:clamp(36px,9.4vw,52px)}
+  .hero__facts{gap:6px 18px;font-size:14px}
+  .hero__media img{aspect-ratio:4/3}
+  .areas__grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);padding-bottom:8px;scrollbar-width:none}
+  .areas__grid::-webkit-scrollbar{display:none}
+  .areas__grid .card{flex:0 0 80vw;scroll-snap-align:center}
+  .card__body{padding:18px 18px 20px}
+  .card__media img{aspect-ratio:16/10}
+  .lesson__btn{grid-template-columns:58px minmax(0,1fr);gap:10px 14px;padding:14px 16px}
+  .lesson__go{grid-column:2;padding-top:0;border-top:0;justify-content:flex-start;font-size:13.5px}
+  .contact__grid{grid-template-columns:1fr}
+  .foot__in{flex-direction:column}
+  .sec{padding-block:clamp(54px,9vw,80px)}
+  .sheet{width:100%}
+  .demo{font-size:12.5px}
+}
+@media (min-width:900px){
+  .totop{display:inline-flex}
+}
+@media (max-width:899px){
+  .hero__in{display:flex;flex-direction:column}
+  .hero__head{order:1}
+  .hero__cta{display:contents}
+  .hero__cta .btn--primary{order:2;margin-top:24px;align-self:flex-start}
+  .hero__media{order:3;margin-top:20px}
+  .hero__cta .btn--ghost{order:4;margin-top:14px;align-self:flex-start}
+  .hero__facts{order:5}
+  .totop{display:none}
+  .body--bar{padding-bottom:78px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<div class="demo">
+  <div class="demo__in">
+    <p class="demo__text">Демо-концепт сайта для «Альтер Эго» от Vionix · это не официальный сайт · <a class="demo__link" href="https://vionixstudio.netlify.app/#brief" target="_blank" rel="noopener">Связаться</a></p>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="#main" aria-label="Альтер Эго — на главную">
+      <svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+        <path d="M23 4.4A17.6 17.6 0 1 0 38 33" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="mark__wave" d="M13.5 26.5c5.6.4 9-1.9 11.6-5 2.4-2.8 5.4-5.4 9.9-5.6" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand__name">Альтер Эго</span>
+        <span class="brand__sub">семейный фитнес-клуб</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#schedule">Расписание</a>
+      <a class="nav__link" href="#areas">Направления</a>
+      <a class="nav__link" href="#tariffs">Абонементы</a>
+      <a class="nav__link" href="#first-visit">Первый визит</a>
+      <a class="nav__link" href="#contact">Контакты</a>
+    </nav>
+    <span class="hdr__phone">+7 (917) 260-68-68</span>
+    <a class="btn btn--primary hdr__cta" href="#schedule">Расписание</a>
+    <button class="icon-btn hdr__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav" data-burger>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <span class="hdr__bar" data-progress aria-hidden="true"></span>
+</header>
+
+<nav class="mnav" id="mnav" aria-label="Меню" data-nav>
+  <div class="mnav__top">
+    <span class="brand__name">Альтер Эго</span>
+    <button class="icon-btn" type="button" aria-label="Закрыть меню" data-close-nav>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <a class="mnav__link" href="#schedule">Расписание</a>
+  <a class="mnav__link" href="#areas">Направления</a>
+  <a class="mnav__link" href="#tariffs">Абонементы</a>
+  <a class="mnav__link" href="#first-visit">Первый визит</a>
+  <a class="mnav__link" href="#contact">Контакты</a>
+  <div class="mnav__foot">
+    <span class="mnav__phone">+7 (917) 260-68-68</span>
+    <span class="mnav__hint">Казань, ул. Николая Ершова, 16 · 1-й этаж</span>
+    <a class="btn btn--primary btn--full" href="#schedule">Посмотреть расписание</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__in">
+      <div class="hero__head">
+        <p class="eyebrow hero__eyebrow">Фитнес-клуб на Ершова, 16</p>
+        <h1 class="hero__h1" id="hero-title">Семейный фитнес в центре Казани</h1>
+        <p class="hero__lead">Тренажёрный зал, бассейн, групповые занятия и секции для детей на улице Николая Ершова, 16.</p>
+      </div>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#schedule">Посмотреть расписание</a>
+        <a class="btn btn--ghost" href="#tariffs">Выбрать абонемент</a>
+      </div>
+      <div class="hero__media">
+        <picture>
+          <source type="image/webp" srcset="bilder/web/hero-bassein-640.webp 640w, bilder/web/hero-bassein-1280.webp 1280w, bilder/web/hero-bassein-1920.webp 1920w" sizes="(min-width:900px) 48vw, 92vw">
+          <img src="bilder/web/hero-bassein-1280.jpg" width="1280" height="854" alt="Пловец в бассейне клуба «Альтер Эго»" fetchpriority="high" decoding="async">
+        </picture>
+        <span class="hero__cap">Бассейн клуба, ул. Николая Ершова, 16</span>
+      </div>
+      <ul class="hero__facts">
+        <li><b>★ 4,4</b> · 333 оценки на Яндекс Картах</li>
+        <li>Пн–Пт 08:00–22:00</li>
+        <li>Сб–Вс 08:00–21:00</li>
+        <li>Абонемент от 3 000 ₽</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec benefits" aria-label="Что есть в клубе">
+    <div class="wrap">
+      <ul class="benefits__list">
+        <li class="benefit"><span class="benefit__n">01</span><span class="benefit__t"><b>Всё на одном адресе</b>зал, бассейн, группы, йога и пилатес</span></li>
+        <li class="benefit"><span class="benefit__n">02</span><span class="benefit__t"><b>Дети и взрослые</b>детский фитнес, плавание и борьба</span></li>
+        <li class="benefit"><span class="benefit__n">03</span><span class="benefit__t"><b>Душ и сауна</b>входят в абонемент, полотенце — своё</span></li>
+        <li class="benefit"><span class="benefit__n">04</span><span class="benefit__t"><b>Центр города</b>Ершова, 16, первый этаж</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--paper areas" id="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <p class="eyebrow">Направления</p>
+        <h2 class="sec__h2" id="areas-title">Один клуб — семь поводов прийти</h2>
+        <p class="sec__lead">Занятия идут группами по расписанию, самостоятельно и с тренером. Всё, что нужно, находится в одном здании.</p>
+      </div>
+      <div class="areas__grid">
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/zal-hall-640.webp 640w, bilder/web/zal-hall-1280.webp 1280w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/zal-hall-1280.jpg" width="1280" height="1280" alt="Тренажёрный зал клуба: тренажёры и степы" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Тренажёрный зал</h3>
+            <p class="card__p">Силовые и кардиотренажёры, свободные веса. Можно заниматься самостоятельно или с тренером, который соберёт программу под вашу задачу.</p>
+            <a class="card__link" href="#schedule" data-goto-filter="zal">Смотреть в расписании
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/gruppy-640.webp 640w, bilder/web/gruppy-1280.webp 1280w, bilder/web/gruppy-1920.webp 1920w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/gruppy-1280.jpg" width="1280" height="854" alt="Групповое занятие со степ-платформами" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Групповые программы</h3>
+            <p class="card__p">Силовые и функциональные форматы, «умное тело», танцы и кардио — от велогонки до программ для спины.</p>
+            <a class="card__link" href="#schedule" data-goto-filter="group">Смотреть в расписании
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/akva-640.webp 640w, bilder/web/akva-1280.webp 1280w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/akva-1280.jpg" width="1280" height="853" alt="Дети в бассейне клуба с плавательными принадлежностями" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Бассейн и аквааэробика</h3>
+            <p class="card__p">Аквааэробика по расписанию, секции и персональные тренировки по плаванию для детей и взрослых.</p>
+            <a class="card__link" href="#schedule" data-goto-filter="pool">Смотреть в расписании
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/pilates-640.webp 640w, bilder/web/pilates-1280.webp 1280w, bilder/web/pilates-1920.webp 1920w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/pilates-1280.jpg" width="1280" height="1111" alt="Занятие на реформере в студии пилатеса" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Пилатес на оборудовании</h3>
+            <p class="card__p">Реформер, кадиллак, трапеция, стул и бочка. Мини-группы по 3–4 человека и персональные занятия.</p>
+            <a class="card__link" href="#tariffs">Об условиях
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/deti-640.webp 640w, bilder/web/deti-1280.webp 1280w, bilder/web/deti-1920.webp 1920w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/deti-1280.jpg" width="1280" height="864" alt="Детская тренировка по боксу с тренером" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Детям</h3>
+            <p class="card__p">ОФП, плавание, бокс и карате. Дети тренируются в группах по возрасту — конкретную группу подскажет ресепшен.</p>
+            <a class="card__link" href="#schedule" data-goto-filter="kids">Смотреть в расписании
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card__media">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/yoga-640.webp 640w, bilder/web/yoga-1280.webp 1280w, bilder/web/yoga-1920.webp 1920w" sizes="(min-width:900px) 380px, (min-width:620px) 46vw, 92vw">
+              <img src="bilder/web/yoga-1280.jpg" width="1280" height="854" alt="Занятие в студии: растяжка на матах у зеркала" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="card__body">
+            <h3 class="card__h3">Йога и мягкий фитнес</h3>
+            <p class="card__p">Отдельная йога-студия с разными форматами и программы для тех, кому нужен спокойный темп и работа с подвижностью.</p>
+            <a class="card__link" href="#schedule" data-goto-filter="group">Смотреть в расписании
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+      <p class="card__note">Ещё в клубе есть направление реабилитации: тренировки для опорно-двигательного аппарата и восстановления после травм — по индивидуальному плану с тренером.</p>
+    </div>
+  </section>
+
+  <section class="sec sched" id="schedule" aria-labelledby="sched-title">
+    <div class="wrap">
+      <div class="sched__head">
+        <div class="reveal">
+          <p class="eyebrow">Расписание</p>
+          <h2 class="sec__h2" id="sched-title">Расписание занятий</h2>
+          <p class="sched__note">Пример расписания. Актуальные занятия уточняйте в клубе.</p>
+          <p class="sched__today" data-today>Пример недели</p>
+        </div>
+      </div>
+      <div class="days" role="group" aria-label="День" data-days>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Пн</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Вт</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Ср</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Чт</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Пт</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Сб</span>
+          <span class="day__d"></span>
+        </button>
+        <button class="day" type="button" data-day>
+          <span class="day__wd">Вс</span>
+          <span class="day__d"></span>
+        </button>
+        <span class="days__mark" aria-hidden="true"></span>
+      </div>
+      <div class="chips" role="group" aria-label="Направление">
+        <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button class="chip" type="button" data-filter="group" aria-pressed="false">Групповые</button>
+        <button class="chip" type="button" data-filter="pool" aria-pressed="false">Бассейн</button>
+        <button class="chip" type="button" data-filter="kids" aria-pressed="false">Детям</button>
+      </div>
+
+      <div class="sched-day" data-wd="1" role="group" aria-label="Понедельник">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="08:30" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">08:30</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="10:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">10:00</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="ОФП 9–13 лет" data-time="15:00" data-trainer="Ирина Петренко">
+              <span class="lesson__time">15:00</span>
+              <span><span class="lesson__name">ОФП 9–13 лет</span><span class="lesson__meta">Ирина Петренко</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Здоровая спина" data-time="19:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">19:00</span>
+              <span><span class="lesson__name">Здоровая спина</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="2" role="group" aria-label="Вторник">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="09:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">09:00</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Плавание, детская группа" data-time="11:00" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">11:00</span>
+              <span><span class="lesson__name">Плавание, детская группа</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Леди Дэнс" data-time="17:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">17:00</span>
+              <span><span class="lesson__name">Леди Дэнс</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="18:30" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">18:30</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="3" role="group" aria-label="Среда">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="08:30" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">08:30</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Йога" data-time="10:00" data-trainer="тренер клуба" data-place="йога-студия">
+              <span class="lesson__time">10:00</span>
+              <span><span class="lesson__name">Йога</span><span class="lesson__meta">тренер клуба · йога-студия</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="ОФП 9–13 лет" data-time="15:00" data-trainer="Ирина Петренко">
+              <span class="lesson__time">15:00</span>
+              <span><span class="lesson__name">ОФП 9–13 лет</span><span class="lesson__meta">Ирина Петренко</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="19:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">19:00</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="4" role="group" aria-label="Четверг">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Здоровая спина" data-time="09:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">09:00</span>
+              <span><span class="lesson__name">Здоровая спина</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Плавание, детская группа" data-time="11:00" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">11:00</span>
+              <span><span class="lesson__name">Плавание, детская группа</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Леди Дэнс" data-time="17:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">17:00</span>
+              <span><span class="lesson__name">Леди Дэнс</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="19:30" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">19:30</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="5" role="group" aria-label="Пятница">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="08:30" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">08:30</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Йога" data-time="10:00" data-trainer="тренер клуба" data-place="йога-студия">
+              <span class="lesson__time">10:00</span>
+              <span><span class="lesson__name">Йога</span><span class="lesson__meta">тренер клуба · йога-студия</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="ОФП 9–13 лет" data-time="15:00" data-trainer="Ирина Петренко">
+              <span class="lesson__time">15:00</span>
+              <span><span class="lesson__name">ОФП 9–13 лет</span><span class="lesson__meta">Ирина Петренко</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="18:30" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">18:30</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="6" role="group" aria-label="Суббота">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="kids">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="ОФП 9–13 лет" data-time="10:00" data-trainer="Ирина Петренко">
+              <span class="lesson__time">10:00</span>
+              <span><span class="lesson__name">ОФП 9–13 лет</span><span class="lesson__meta">Ирина Петренко</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Плавание, детская группа" data-time="11:00" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">11:00</span>
+              <span><span class="lesson__name">Плавание, детская группа</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Аквааэробика" data-time="12:00" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">12:00</span>
+              <span><span class="lesson__name">Аквааэробика</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="13:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">13:00</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="sched-day" data-wd="7" role="group" aria-label="Воскресенье">
+        <ul class="sched-list">
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Йога" data-time="10:00" data-trainer="тренер клуба" data-place="йога-студия">
+              <span class="lesson__time">10:00</span>
+              <span><span class="lesson__name">Йога</span><span class="lesson__meta">тренер клуба · йога-студия</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Пилатес" data-time="11:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">11:00</span>
+              <span><span class="lesson__name">Пилатес</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="kids pool">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Плавание, детская группа" data-time="12:00" data-trainer="тренер клуба" data-place="бассейн">
+              <span class="lesson__time">12:00</span>
+              <span><span class="lesson__name">Плавание, детская группа</span><span class="lesson__meta">тренер клуба · бассейн</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="lesson" data-tags="group">
+            <a class="lesson__btn" href="#demo-booking" data-book data-title="Здоровая спина" data-time="15:00" data-trainer="Анастасия Исламова" data-place="зал">
+              <span class="lesson__time">15:00</span>
+              <span><span class="lesson__name">Здоровая спина</span><span class="lesson__meta">Анастасия Исламова · зал</span></span>
+              <span class="lesson__go">Попробовать запись
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <p class="sched-empty" hidden data-empty>По выбранным фильтрам занятий нет. Выберите другое направление или дату.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--paper tariffs" id="tariffs" aria-labelledby="tariffs-title">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <p class="eyebrow">Цены</p>
+        <h2 class="sec__h2" id="tariffs-title">Абонементы</h2>
+        <p class="sec__lead">Абонементы на 30 дней. Цены и условия уточняйте в клубе.</p>
+      </div>
+      <div class="tariffs__grid">
+        <article class="tariff reveal">
+          <h3 class="tariff__name">Зал и групповые занятия</h3>
+          <p class="tariff__price">3 000 ₽</p>
+          <ul class="tariff__rows">
+            <li><span>Тренажёрный зал</span><span class="tariff__val">✓</span></li>
+            <li><span>Групповые занятия</span><span class="tariff__val">✓</span></li>
+            <li><span>Аквааэробика</span><span class="tariff__val is-no">—</span></li>
+            <li><span>Душ и сауна</span><span class="tariff__val">✓</span></li>
+            <li><span>Время посещения</span><span class="tariff__val">весь день</span></li>
+          </ul>
+          <a class="btn btn--primary" href="#demo-booking" data-book data-plan="Абонемент «Зал и групповые занятия»" data-price="3 000 ₽">Спросить про абонемент</a>
+        </article>
+        <article class="tariff reveal">
+          <h3 class="tariff__name">Зал, группы и аквааэробика</h3>
+          <p class="tariff__price">4 000 ₽</p>
+          <ul class="tariff__rows">
+            <li><span>Тренажёрный зал</span><span class="tariff__val">✓</span></li>
+            <li><span>Групповые занятия</span><span class="tariff__val">✓</span></li>
+            <li><span>Аквааэробика</span><span class="tariff__val">✓</span></li>
+            <li><span>Душ и сауна</span><span class="tariff__val">✓</span></li>
+            <li><span>Время посещения</span><span class="tariff__val">весь день</span></li>
+          </ul>
+          <a class="btn btn--primary" href="#demo-booking" data-book data-plan="Абонемент «Зал, группы и аквааэробика»" data-price="4 000 ₽">Спросить про абонемент</a>
+        </article>
+        <article class="tariff reveal">
+          <h3 class="tariff__name">Дневной абонемент</h3>
+          <p class="tariff__price">3 500 ₽</p>
+          <ul class="tariff__rows">
+            <li><span>Тренажёрный зал</span><span class="tariff__val">✓</span></li>
+            <li><span>Групповые занятия</span><span class="tariff__val">✓</span></li>
+            <li><span>Аквааэробика</span><span class="tariff__val">✓</span></li>
+            <li><span>Душ и сауна</span><span class="tariff__val">✓</span></li>
+            <li><span>Время посещения</span><span class="tariff__val">08:00–16:00</span></li>
+          </ul>
+          <a class="btn btn--primary" href="#demo-booking" data-book data-plan="Абонемент «Дневной абонемент»" data-price="3 500 ₽">Спросить про абонемент</a>
+        </article>
+      </div>
+      <p class="tariffs__note">Полотенце и принадлежности для душа — свои, питьевая вода в кулерах есть.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--dark about" id="about" aria-labelledby="about-title">
+    <div class="wrap about__in">
+      <div class="reveal">
+        <p class="eyebrow">О клубе</p>
+        <h2 class="sec__h2" id="about-title">Клуб работает с 2005 года</h2>
+        <p class="about__p">«Альтер Эго» работает с 2005 года. Здесь можно тренироваться самому, ходить в группы по расписанию и приводить детей — всё в одном здании в центре Казани.</p>
+        <p class="about__p">Для новичков есть персональные тренировки, в том числе без покупки клубной карты. Для тех, кто восстанавливается после травм, — направление реабилитации.</p>
+        <ul class="about__list">
+          <li>Тренажёрный зал, бассейн и залы для групп</li>
+          <li>Отдельная йога-студия и пилатес на большом оборудовании</li>
+          <li>Детский фитнес, плавание, бокс и карате</li>
+          <li>Сауна и душ в абонементе</li>
+        </ul>
+      </div>
+      <div>
+        <div class="rail" role="group" aria-label="Фотографии клуба">
+          <div class="rail__item">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/stena-640.webp 640w" sizes="(min-width:900px) 260px, 216px">
+              <img src="bilder/web/stena-640.jpg" width="640" height="853" alt="Логотип клуба на стене зала со штангой" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="rail__item">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/trenery-640.webp 640w" sizes="(min-width:900px) 260px, 216px">
+              <img src="bilder/web/trenery-640.jpg" width="640" height="959" alt="Тренер помогает посетительнице в тренажёрном зале" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="rail__item">
+            <picture>
+              <source type="image/webp" srcset="bilder/web/zal-640.webp 640w" sizes="(min-width:900px) 260px, 216px">
+              <img src="bilder/web/zal-640.jpg" width="640" height="959" alt="Становая тяга со штангой в зале клуба" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+        <p class="about__cap">Фотографии клуба с его сайта alteregokazan.ru.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--surface visit" id="first-visit" aria-labelledby="visit-title">
+    <div class="wrap visit__in">
+      <div class="reveal">
+        <p class="eyebrow">Первый визит</p>
+        <h2 class="sec__h2" id="visit-title">Планируете прийти впервые?</h2>
+        <p class="visit__lead">Посмотрите расписание или уточните в клубе, как проходит первое посещение. Ниже — что стоит взять с собой и что уже включено.</p>
+        <ul class="visit__list">
+          <li>Полотенце и принадлежности для душа — свои: душ и сауна включены в абонемент.</li>
+          <li>Бутылка для воды: в клубе есть кулеры с питьевой водой.</li>
+          <li>Клуб на первом этаже дома по адресу Ершова, 16.</li>
+          <li>Спортивную форму и обувь для зала или бассейна.</li>
+        </ul>
+        <div class="visit__cta">
+          <a class="btn btn--primary" href="#demo-booking" data-book data-interest="first">Посмотреть, как записаться</a>
+          <span class="visit__hint">Это демонстрация: данные в клуб не отправляются.</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3 class="faq__title">Частые вопросы</h3>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__q">Можно ли заниматься с тренером без клубной карты?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="faq__a">Да. Клуб указывает, что персональные тренировки возможны без покупки клубной карты. Условия и стоимость уточняйте на ресепшене.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Что входит в абонемент?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="faq__a">Групповые тренировки по расписанию, самостоятельные занятия в тренажёрном зале, душ и сауна. В тарифах за 4 000 ₽ и дневном дополнительно аквааэробика по расписанию.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Есть ли занятия для детей?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="faq__a">Да: детский фитнес, ОФП, плавание, бокс и карате. Возраст групп и расписание уточняйте у администратора — набор групп меняется.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Есть ли скидка при продлении?
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>
+            </summary>
+            <p class="faq__a">Клуб сообщал о скидке 5 % при покупке следующего абонемента в течение 5 дней после окончания текущего. Актуальность акции подтверждайте в клубе.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--dark contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__in">
+      <div class="reveal">
+        <p class="eyebrow">Контакты</p>
+        <h2 class="sec__h2" id="contact-title">Приходите на Ершова, 16</h2>
+        <div class="contact__grid">
+          <div>
+            <p class="contact__label">Адрес</p>
+            <p class="contact__val">Казань, ул. Николая Ершова, 16<br>1-й этаж</p>
+          </div>
+          <div>
+            <p class="contact__label">Телефон ресепшена</p>
+            <p class="contact__val contact__val--big">+7 (917) 260-68-68</p>
+            <p class="contact__small">Номер дан текстом: в демо звонки не отправляются.</p>
+          </div>
+          <div>
+            <p class="contact__label">Часы работы</p>
+            <p class="contact__val">Пн–Пт 08:00–22:00<br>Сб–Вс 08:00–21:00</p>
+            <p class="contact__small">В праздники уточняйте по телефону.</p>
+          </div>
+          <div>
+            <p class="contact__label">Как добраться</p>
+            <p class="contact__val">Центр Казани,<br>первый этаж дома</p>
+            <p class="contact__small">Маршрут откроется в Яндекс Картах по нажатию.</p>
+          </div>
+        </div>
+        <div class="contact__links">
+          <a class="btn btn--light" href="https://yandex.ru/maps/org/alter_ego/1179345819/" target="_blank" rel="noopener">Как добраться</a>
+          <a class="btn btn--ghost" href="https://vk.com/alteregokazan" target="_blank" rel="noopener">ВКонтакте</a>
+          <a class="btn btn--ghost" href="https://telegram.me/alteregokazan" target="_blank" rel="noopener">Telegram</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="contact__card">
+          <div class="rate">4,4 <small>/ 5</small></div>
+          <p class="rate__stars">★★★★☆</p>
+          <p>333 оценки на Яндекс Картах — по данным на 28 ноября 2026 года. Отзывы гостей открываются в карточке клуба.</p>
+          <div class="contact__links">
+            <a class="btn btn--ghost" href="https://yandex.ru/maps/org/alter_ego/1179345819/reviews/" target="_blank" rel="noopener">Смотреть отзывы</a>
+          </div>
+        </div>
+        <div class="demo-booking" id="demo-booking">
+          <h3>Здесь гость отправит заявку</h3>
+          <p>На настоящем сайте кнопка «Записаться» открывает форму, а заявка уходит в WhatsApp, SMS или по звонку на ресепшен. В демо заявка никуда не уходит: данные не сохраняются и в клуб не отправляются.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <div class="foot__brand">
+        <svg class="mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <path d="M23 4.4A17.6 17.6 0 1 0 38 33" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path class="mark__wave" d="M13.5 26.5c5.6.4 9-1.9 11.6-5 2.4-2.8 5.4-5.4 9.9-5.6" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">Альтер Эго</span>
+      </div>
+      <p class="foot__legal">Концепт: «Альтер Эго» этот сайт не заказывал. Фото и данные — из открытых источников, принадлежат правообладателям. Удалим по первому запросу.</p>
+    </div>
+    <div>
+      <p class="foot__credit">Демо-концепт разработан студией Vionix.<br><a href="https://vionixstudio.netlify.app/" target="_blank" rel="noopener">vionixstudio.netlify.app</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" data-mbar>
+  <div class="mbar__in">
+    <a class="mbar__a" href="#schedule">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+      Расписание
+    </a>
+    <a class="mbar__a" href="#tariffs">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 11h8M8 15h5"/></svg>
+      Абонементы
+    </a>
+    <a class="mbar__a" href="https://yandex.ru/maps/org/alter_ego/1179345819/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      Маршрут
+    </a>
+  </div>
+</div>
+
+<button class="totop" type="button" aria-label="Наверх" data-top>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<dialog class="sheet" id="book" aria-labelledby="book-title">
+  <div class="sheet__in">
+    <div class="sheet__top">
+      <div>
+        <h2 class="sheet__title" id="book-title">Пример записи</h2>
+        <p class="sheet__note sheet__note--tight">Это демонстрация записи. Данные в клуб не отправляются.</p>
+      </div>
+      <button class="icon-btn" type="button" aria-label="Закрыть" data-close-book>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="sheet__summary" data-summary>
+      <p class="sheet__course" data-course>ОФП 9–13 лет</p>
+      <p class="sheet__detail" data-when>Сегодня · 10:00</p>
+      <p class="sheet__detail" data-who>Ирина Петренко</p>
+    </div>
+    <button class="btn btn--primary btn--full" type="button" data-confirm>Показать подтверждение</button>
+    <p class="sheet__ok" data-ok hidden><b>Готово. Так гость получит подтверждение записи.</b> Это демо — в клуб ничего не отправлено.</p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  var doc = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+
+  /* Kopfleiste, Fortschritt, mobile Leiste, Nach-oben */
+  var hdr = $('.hdr'), bar = $('[data-progress]'), top = $('[data-top]');
+  var mbar = $('[data-mbar]'), hero = $('.hero'), contact = $('#contact');
+  function onScroll() {
+    var y = window.pageYOffset;
+    hdr.classList.toggle('is-small', y > 40);
+    var h = doc.scrollHeight - window.innerHeight;
+    if (bar) bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, y / h) : 0) + ')';
+    if (top) top.classList.toggle('is-on', y > window.innerHeight * 2);
+    if (mbar) {
+      var pastHero = y > (hero ? hero.offsetHeight - 60 : 0);
+      var atContact = contact ? contact.getBoundingClientRect().top < window.innerHeight * 0.9 : false;
+      var on = pastHero && !atContact;
+      mbar.classList.toggle('is-on', on);
+      document.body.classList.toggle('body--bar', on);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  if (top) top.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' });
+  });
+
+  /* Mobiles Menü */
+  var burger = $('[data-burger]'), nav = $('[data-nav]'), closeNav = $('[data-close-nav]');
+  function setNav(open) {
+    nav.classList.toggle('is-open', open);
+    doc.classList.toggle('is-locked', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    if (open) { if (closeNav) closeNav.focus(); }
+    else burger.focus();
+  }
+  if (burger && nav) {
+    burger.addEventListener('click', function () { setNav(!nav.classList.contains('is-open')); });
+    if (closeNav) closeNav.addEventListener('click', function () { setNav(false); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setNav(false); });
+    document.addEventListener('keydown', function (e) {
+      if (!nav.classList.contains('is-open')) return;
+      if (e.key === 'Escape') { setNav(false); return; }
+      if (e.key !== 'Tab') return;
+      var f = $$('a, button', nav).filter(function (el) { return el.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+  }
+
+  /* Einblendungen */
+  var reveals = $$('.reveal');
+  if ('IntersectionObserver' in window && !reduce.matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* Kursplan: Tage, Filter, leerer Zustand */
+  var dayBtns = $$('[data-day]'), panels = $$('.sched-day'), mark = $('.days__mark');
+  var daysWrap = $('[data-days]'), todayLine = $('[data-today]');
+  var chips = $$('[data-filter]'), empty = $('[data-empty]');
+  var filter = 'all', activeWd = 1, selectedIdx = 0;
+  var df = new Intl.DateTimeFormat('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
+  var dfShort = new Intl.DateTimeFormat('ru-RU', { weekday: 'short' });
+  var today = new Date();
+
+  function dayDate(i) { var d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i); return d; }
+  function wdOf(d) { var w = d.getDay(); return w === 0 ? 7 : w; }
+
+  dayBtns.forEach(function (b, i) {
+    var d = dayDate(i);
+    var short = dfShort.format(d).replace('.', '');
+    b.dataset.wd = String(wdOf(d));
+    b.querySelector('.day__wd').textContent = short.charAt(0).toUpperCase() + short.slice(1);
+    b.querySelector('.day__d').textContent = String(d.getDate());
+    b.setAttribute('aria-label', df.format(d));
+    if (i === 0) { b.classList.add('is-today'); b.setAttribute('aria-current', 'date'); }
+  });
+
+  function applyFilter() {
+    var visible = 0;
+    panels.forEach(function (p) {
+      $$('.lesson', p).forEach(function (li) {
+        var tags = (li.dataset.tags || '').split(' ');
+        var show = filter === 'all' || tags.indexOf(filter) !== -1;
+        li.hidden = !show;
+        if (show && p.dataset.wd === String(activeWd)) visible++;
+      });
+    });
+    if (empty) empty.hidden = visible > 0;
+  }
+
+  function selectDay(idx) {
+    var btn = dayBtns[idx];
+    if (!btn) return;
+    selectedIdx = idx;
+    activeWd = Number(btn.dataset.wd);
+    dayBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+    panels.forEach(function (p) { p.classList.toggle('is-on', p.dataset.wd === String(activeWd)); });
+    if (daysWrap) daysWrap.style.setProperty('--i', String(idx));
+    if (todayLine) todayLine.innerHTML = (idx === 0 ? '<b>Сегодня, </b>' : '<b>Выбрано: </b>') + df.format(dayDate(idx));
+    applyFilter();
+  }
+
+  dayBtns.forEach(function (b, i) { b.addEventListener('click', function () { selectDay(i); }); });
+
+  function setFilter(f) {
+    filter = f;
+    chips.forEach(function (c) {
+      var on = c.dataset.filter === f;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyFilter();
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { setFilter(c.dataset.filter); }); });
+
+  if (daysWrap) daysWrap.setAttribute('aria-label', 'День');
+  selectDay(0);
+
+  /* Karten-Sprünge mit gesetztem Filter */
+  $$('[data-goto-filter]').forEach(function (a) {
+    a.addEventListener('click', function () { setFilter(a.dataset.gotoFilter); });
+  });
+
+  /* Buchungsdialog (Demo) — ohne Eingabefelder, nur ansehen */
+  var dlg = $('#book');
+  var courseEl = $('[data-course]'), whenEl = $('[data-when]'), whoEl = $('[data-who]');
+  var okBox = $('[data-ok]'), confirmBtn = $('[data-confirm]'), closeBtn = $('[data-close-book]');
+  var lastOpener = null;
+
+  function openBook(btn, data) {
+    if (!dlg || !dlg.showModal) return;
+    lastOpener = btn || null;
+    if (!dlg.open) dlg.showModal();
+    okBox.hidden = true;
+    if (confirmBtn) confirmBtn.hidden = false;
+    courseEl.textContent = data.title;
+    whenEl.textContent = data.when;
+    whoEl.textContent = data.who;
+    window.setTimeout(function () { if (confirmBtn) confirmBtn.focus(); }, 60);
+  }
+
+  $$('[data-book]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      var data;
+      if (b.dataset.title) {
+        data = {
+          title: b.dataset.title,
+          when: df.format(dayDate(selectedIdx)) + ' · ' + b.dataset.time,
+          who: b.dataset.place ? b.dataset.trainer + ' · ' + b.dataset.place : b.dataset.trainer
+        };
+      } else if (b.dataset.plan) {
+        data = {
+          title: b.dataset.plan,
+          when: 'на 30 дней',
+          who: b.dataset.price + ' · условия уточнит администратор'
+        };
+      } else {
+        data = {
+          title: 'Первое посещение',
+          when: 'Запись на занятие по расписанию',
+          who: 'Администратор клуба подтвердит время'
+        };
+      }
+      openBook(b, data);
+    });
+  });
+
+  function closeBook() {
+    if (!dlg || !dlg.open) return;
+    dlg.close();
+    if (lastOpener) lastOpener.focus();
+  }
+  if (closeBtn) closeBtn.addEventListener('click', closeBook);
+  if (dlg) {
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) closeBook(); });
+    dlg.addEventListener('cancel', function (e) { e.preventDefault(); closeBook(); });
+  }
+  if (confirmBtn) confirmBtn.addEventListener('click', function () {
+    okBox.hidden = false;
+    confirmBtn.hidden = true;
+    okBox.scrollIntoView({ block: 'nearest', behavior: reduce.matches ? 'auto' : 'smooth' });
+  });
+
+  /* Anker mit weichem Scrollen */
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented) return;
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth', block: 'start' });
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+  });
+})();
+</script>
+</body>
+</html>
