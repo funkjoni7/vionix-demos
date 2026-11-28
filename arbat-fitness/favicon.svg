@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Арбат-Фитнес">
+  <rect width="64" height="64" rx="14" fill="#141514"/>
+  <path d="M14 46V18h7.5l10.5 16 10.5-16H50v28h-7.4V31.6L32.7 47h-1.4L21.4 31.6V46z" fill="#F3F3EF"/>
+  <rect x="14" y="50" width="36" height="4" rx="2" fill="#CE1015"/>
+</svg>
